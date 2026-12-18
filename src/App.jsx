@@ -49,30 +49,321 @@ function Theory() {
         </h2>
         <p className="text-slate-600 mb-4">
           Оскільки в будь-яких прямокутних трикутниках уже є по одному рівному
-          куту ($90^\circ$), доводити їхню подібність набагато простіше!
+          куту (90°), доводити їхню подібність набагато простіше!
         </p>
         <div className="grid md:grid-cols-2 gap-4">
-          <div className="bg-slate-50 border border-slate-200 rounded-xl p-4">
-            <h3 className="font-bold text-blue-700 mb-2">
-              За гострим кутом (наслідок з II ознаки)
-            </h3>
-            <p className="text-sm text-slate-700">
-              Якщо гострий кут одного прямокутного трикутника дорівнює гострому
-              куту другого прямокутного трикутника, то ці трикутники подібні.
-            </p>
-            <div className="mt-3 text-xs font-mono bg-white p-2 rounded border border-slate-200 text-slate-600">
+          <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 flex flex-col justify-between">
+            <div>
+              <h3 className="font-bold text-blue-700 mb-2">
+                За гострим кутом (наслідок з II ознаки)
+              </h3>
+              <p className="text-sm text-slate-700 mb-3">
+                Якщо гострий кут одного прямокутного трикутника дорівнює
+                гострому куту другого прямокутного трикутника, то ці трикутники
+                подібні.
+              </p>
+
+              <div className="bg-white border border-slate-200 rounded-lg p-3 mb-3 flex justify-center">
+                <svg
+                  role="img"
+                  aria-label="Подібність за рівними гострими кутами"
+                  viewBox="0 0 280 110"
+                  className="w-full max-w-[260px] h-auto"
+                >
+                  <polygon
+                    points="20,90 20,25 110,90"
+                    fill="rgba(59,130,246,0.1)"
+                    stroke="#1e293b"
+                    strokeWidth="2"
+                    strokeLinejoin="round"
+                  />
+                  <path
+                    d="M 20,80 L 30,80 L 30,90"
+                    fill="none"
+                    stroke="#1e293b"
+                    strokeWidth="1.5"
+                  />
+
+                  <path
+                    d="M 90,90 A 20,20 0 0,0 94,78"
+                    fill="none"
+                    stroke="#dc2626"
+                    strokeWidth="2"
+                  />
+                  <text
+                    x="10"
+                    y="95"
+                    fontSize="12"
+                    fontWeight="bold"
+                    fill="#1e293b"
+                  >
+                    C
+                  </text>
+                  <text
+                    x="12"
+                    y="20"
+                    fontSize="12"
+                    fontWeight="bold"
+                    fill="#1e293b"
+                  >
+                    B
+                  </text>
+                  <text
+                    x="114"
+                    y="95"
+                    fontSize="12"
+                    fontWeight="bold"
+                    fill="#dc2626"
+                  >
+                    A
+                  </text>
+
+                  <text
+                    x="135"
+                    y="65"
+                    fontSize="22"
+                    fontWeight="bold"
+                    fill="#2563eb"
+                    textAnchor="middle"
+                  >
+                    ~
+                  </text>
+
+                  <polygon
+                    points="160,90 160,40 230,90"
+                    fill="rgba(99,102,241,0.1)"
+                    stroke="#1e293b"
+                    strokeWidth="2"
+                    strokeLinejoin="round"
+                  />
+                  <path
+                    d="M 160,81 L 169,81 L 169,90"
+                    fill="none"
+                    stroke="#1e293b"
+                    strokeWidth="1.5"
+                  />
+
+                  <path
+                    d="M 212,90 A 18,18 0 0,0 216,80"
+                    fill="none"
+                    stroke="#dc2626"
+                    strokeWidth="2"
+                  />
+                  <text
+                    x="148"
+                    y="95"
+                    fontSize="12"
+                    fontWeight="bold"
+                    fill="#1e293b"
+                  >
+                    C₁
+                  </text>
+                  <text
+                    x="150"
+                    y="34"
+                    fontSize="12"
+                    fontWeight="bold"
+                    fill="#1e293b"
+                  >
+                    B₁
+                  </text>
+                  <text
+                    x="234"
+                    y="95"
+                    fontSize="12"
+                    fontWeight="bold"
+                    fill="#dc2626"
+                  >
+                    A₁
+                  </text>
+                </svg>
+              </div>
+            </div>
+            <div className="text-xs font-mono bg-white p-2 rounded border border-slate-200 text-slate-600 text-center">
               ∠C = ∠C₁ = 90°, ∠A = ∠A₁ ⇒ △ABC ~ △A₁B₁C₁
             </div>
           </div>
-          <div className="bg-slate-50 border border-slate-200 rounded-xl p-4">
-            <h3 className="font-bold text-blue-700 mb-2">
-              За двома катетами (наслідок з I ознаки)
-            </h3>
-            <p className="text-sm text-slate-700">
-              Прямокутні трикутники подібні, якщо катети одного з них
-              пропорційні катетам другого.
-            </p>
-            <div className="mt-3 text-xs font-mono bg-white p-2 rounded border border-slate-200 text-slate-600">
+          <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 flex flex-col justify-between">
+            <div>
+              <h3 className="font-bold text-blue-700 mb-2">
+                За двома катетами (наслідок з I ознаки)
+              </h3>
+              <p className="text-sm text-slate-700 mb-3">
+                Прямокутні трикутники подібні, якщо катети одного з них
+                пропорційні катетам другого.
+              </p>
+
+              <div className="bg-white border border-slate-200 rounded-lg p-3 mb-3 flex justify-center">
+                <svg
+                  role="img"
+                  aria-label="Подібність за пропорційними катетами"
+                  viewBox="0 0 280 110"
+                  className="w-full max-w-[260px] h-auto"
+                >
+                  <polygon
+                    points="20,90 20,25 110,90"
+                    fill="rgba(59,130,246,0.1)"
+                    stroke="#1e293b"
+                    strokeWidth="2"
+                    strokeLinejoin="round"
+                  />
+                  <line
+                    x1="20"
+                    y1="90"
+                    x2="20"
+                    y2="25"
+                    stroke="#2563eb"
+                    strokeWidth="3"
+                  />
+                  <line
+                    x1="20"
+                    y1="90"
+                    x2="110"
+                    y2="90"
+                    stroke="#059669"
+                    strokeWidth="3"
+                  />
+                  <path
+                    d="M 20,80 L 30,80 L 30,90"
+                    fill="none"
+                    stroke="#1e293b"
+                    strokeWidth="1.5"
+                  />
+                  <text
+                    x="10"
+                    y="95"
+                    fontSize="12"
+                    fontWeight="bold"
+                    fill="#1e293b"
+                  >
+                    C
+                  </text>
+                  <text
+                    x="12"
+                    y="20"
+                    fontSize="12"
+                    fontWeight="bold"
+                    fill="#1e293b"
+                  >
+                    B
+                  </text>
+                  <text
+                    x="114"
+                    y="95"
+                    fontSize="12"
+                    fontWeight="bold"
+                    fill="#1e293b"
+                  >
+                    A
+                  </text>
+                  <text
+                    x="8"
+                    y="60"
+                    fontSize="11"
+                    fontWeight="bold"
+                    fill="#2563eb"
+                  >
+                    b
+                  </text>
+                  <text
+                    x="65"
+                    y="104"
+                    fontSize="11"
+                    fontWeight="bold"
+                    fill="#059669"
+                  >
+                    a
+                  </text>
+
+                  <text
+                    x="135"
+                    y="65"
+                    fontSize="22"
+                    fontWeight="bold"
+                    fill="#2563eb"
+                    textAnchor="middle"
+                  >
+                    ~
+                  </text>
+
+                  <polygon
+                    points="160,90 160,40 230,90"
+                    fill="rgba(99,102,241,0.1)"
+                    stroke="#1e293b"
+                    strokeWidth="2"
+                    strokeLinejoin="round"
+                  />
+                  <line
+                    x1="160"
+                    y1="90"
+                    x2="160"
+                    y2="40"
+                    stroke="#2563eb"
+                    strokeWidth="3"
+                  />
+                  <line
+                    x1="160"
+                    y1="90"
+                    x2="230"
+                    y2="90"
+                    stroke="#059669"
+                    strokeWidth="3"
+                  />
+                  <path
+                    d="M 160,81 L 169,81 L 169,90"
+                    fill="none"
+                    stroke="#1e293b"
+                    strokeWidth="1.5"
+                  />
+                  <text
+                    x="148"
+                    y="95"
+                    fontSize="12"
+                    fontWeight="bold"
+                    fill="#1e293b"
+                  >
+                    C₁
+                  </text>
+                  <text
+                    x="150"
+                    y="34"
+                    fontSize="12"
+                    fontWeight="bold"
+                    fill="#1e293b"
+                  >
+                    B₁
+                  </text>
+                  <text
+                    x="234"
+                    y="95"
+                    fontSize="12"
+                    fontWeight="bold"
+                    fill="#1e293b"
+                  >
+                    A₁
+                  </text>
+                  <text
+                    x="146"
+                    y="68"
+                    fontSize="11"
+                    fontWeight="bold"
+                    fill="#2563eb"
+                  >
+                    b₁
+                  </text>
+                  <text
+                    x="195"
+                    y="104"
+                    fontSize="11"
+                    fontWeight="bold"
+                    fill="#059669"
+                  >
+                    a₁
+                  </text>
+                </svg>
+              </div>
+            </div>
+            <div className="text-xs font-mono bg-white p-2 rounded border border-slate-200 text-slate-600 text-center">
               ∠C = ∠C₁ = 90°, AC/A₁C₁ = BC/B₁C₁ ⇒ △ABC ~ △A₁B₁C₁
             </div>
           </div>
@@ -92,6 +383,122 @@ function Theory() {
           два подібні між собою прямокутні трикутники, кожний з яких подібний
           даному трикутнику:
         </p>
+
+        <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 my-4 flex justify-center">
+          <svg
+            role="img"
+            aria-label="Висота CD ділить трикутник ABC на два подібні трикутники"
+            viewBox="0 0 360 170"
+            className="w-full max-w-sm h-auto"
+          >
+            <polygon
+              points="40,140 120,140 120,40"
+              fill="rgba(59,130,246,0.14)"
+            />
+            <polygon
+              points="120,140 320,140 120,40"
+              fill="rgba(99,102,241,0.14)"
+            />
+
+            <polygon
+              points="40,140 320,140 120,40"
+              fill="none"
+              stroke="#1e293b"
+              strokeWidth="2.5"
+              strokeLinejoin="round"
+            />
+
+            <line
+              x1="120"
+              y1="40"
+              x2="120"
+              y2="140"
+              stroke="#dc2626"
+              strokeWidth="2.5"
+              strokeDasharray="5,4"
+            />
+
+            <line
+              x1="40"
+              y1="140"
+              x2="120"
+              y2="140"
+              stroke="#2563eb"
+              strokeWidth="4"
+            />
+            <line
+              x1="120"
+              y1="140"
+              x2="320"
+              y2="140"
+              stroke="#4f46e5"
+              strokeWidth="4"
+            />
+
+            <path
+              d="M 120,128 L 132,128 L 132,140"
+              fill="none"
+              stroke="#dc2626"
+              strokeWidth="1.5"
+            />
+
+            <path
+              d="M 111,45 L 116,54 L 125,49"
+              fill="none"
+              stroke="#1e293b"
+              strokeWidth="1.5"
+            />
+
+            <text x="25" y="145" fontSize="14" fontWeight="bold" fill="#1e293b">
+              A
+            </text>
+            <text
+              x="326"
+              y="145"
+              fontSize="14"
+              fontWeight="bold"
+              fill="#1e293b"
+            >
+              B
+            </text>
+            <text x="115" y="28" fontSize="14" fontWeight="bold" fill="#1e293b">
+              C
+            </text>
+            <text
+              x="115"
+              y="160"
+              fontSize="14"
+              fontWeight="bold"
+              fill="#dc2626"
+            >
+              D
+            </text>
+
+            <text x="128" y="95" fontSize="12" fontWeight="bold" fill="#dc2626">
+              висота
+            </text>
+            <text
+              x="80"
+              y="158"
+              fontSize="11"
+              fontWeight="600"
+              fill="#2563eb"
+              textAnchor="middle"
+            >
+              проєкція AD
+            </text>
+            <text
+              x="220"
+              y="158"
+              fontSize="11"
+              fontWeight="600"
+              fill="#4f46e5"
+              textAnchor="middle"
+            >
+              проєкція BD
+            </text>
+          </svg>
+        </div>
         <div className="flex flex-wrap gap-3 justify-center my-4">
           <span className="formula-badge">△ABC ~ △ACD</span>
           <span className="formula-badge">△ABC ~ △CBD</span>
@@ -149,6 +556,7 @@ function Theory() {
     </section>
   );
 }
+
 function Triangle() {
   const [ad, setAD] = useState(9),
     [bd, setBD] = useState(16);
