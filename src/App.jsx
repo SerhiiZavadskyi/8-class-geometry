@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 const tabs = [
   ["theory", "📚 Теорія"],
   ["interactive", "🎛️ Інтерактивна модель"],
@@ -1023,11 +1023,20 @@ function TreeProblem() {
 }
 
 const lessonTitle = "Подібність прямокутних трикутників";
-const lessonId = "right-triangle-similarity";
+const lessonRoute = "#/right-triangle-similarity";
+
+function subscribeToRoute(onChange) {
+  window.addEventListener("hashchange", onChange);
+  return () => window.removeEventListener("hashchange", onChange);
+}
+
+function getRoute() {
+  return window.location.hash || "#/";
+}
 
 export default function App() {
-  const lesson = new URLSearchParams(window.location.search).get("lesson");
-  if (lesson === lessonId) return <Lesson />;
+  const route = useSyncExternalStore(subscribeToRoute, getRoute);
+  if (route === lessonRoute) return <Lesson />;
   return (
     <main className="min-h-screen bg-gray-100 px-4 pt-[13vh] pb-12">
       <title>Тема</title>
@@ -1039,7 +1048,7 @@ export default function App() {
         className="mx-auto max-w-2xl rounded-xl bg-white p-4 shadow-lg sm:p-9"
       >
         <a
-          href={`?lesson=${lessonId}`}
+          href={lessonRoute}
           className="block rounded-xl bg-[#2f7eff] p-5 text-lg font-medium text-white transition-colors hover:bg-blue-600 focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-blue-700 sm:p-6 sm:text-2xl"
         >
           {lessonTitle}
@@ -1062,7 +1071,7 @@ function Lesson() {
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
           <div>
             <a
-              href="./"
+              href="#/"
               className="inline-block mb-3 text-sm font-semibold hover:underline"
             >
               ← На головну
