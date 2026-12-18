@@ -388,20 +388,20 @@ function Theory() {
           <svg
             role="img"
             aria-label="Висота CD ділить трикутник ABC на два подібні трикутники"
-            viewBox="0 0 360 170"
+            viewBox="-10 -16 360 186"
             className="w-full max-w-sm h-auto"
           >
             <polygon
-              points="40,140 120,140 120,40"
+              points="40,140 120,140 120,20"
               fill="rgba(59,130,246,0.14)"
             />
             <polygon
-              points="120,140 320,140 120,40"
+              points="120,140 300,140 120,20"
               fill="rgba(99,102,241,0.14)"
             />
 
             <polygon
-              points="40,140 320,140 120,40"
+              points="40,140 300,140 120,20"
               fill="none"
               stroke="#1e293b"
               strokeWidth="2.5"
@@ -410,7 +410,7 @@ function Theory() {
 
             <line
               x1="120"
-              y1="40"
+              y1="20"
               x2="120"
               y2="140"
               stroke="#dc2626"
@@ -429,7 +429,7 @@ function Theory() {
             <line
               x1="120"
               y1="140"
-              x2="320"
+              x2="300"
               y2="140"
               stroke="#4f46e5"
               strokeWidth="4"
@@ -443,7 +443,7 @@ function Theory() {
             />
 
             <path
-              d="M 111,45 L 116,54 L 125,49"
+              d="M 112,32 L 124,40 L 132,28"
               fill="none"
               stroke="#1e293b"
               strokeWidth="1.5"
@@ -453,7 +453,7 @@ function Theory() {
               A
             </text>
             <text
-              x="326"
+              x="306"
               y="145"
               fontSize="14"
               fontWeight="bold"
@@ -461,7 +461,7 @@ function Theory() {
             >
               B
             </text>
-            <text x="115" y="28" fontSize="14" fontWeight="bold" fill="#1e293b">
+            <text x="115" y="8" fontSize="14" fontWeight="bold" fill="#1e293b">
               C
             </text>
             <text
@@ -488,7 +488,7 @@ function Theory() {
               проєкція AD
             </text>
             <text
-              x="220"
+              x="210"
               y="158"
               fontSize="11"
               fontWeight="600"
@@ -1021,7 +1021,35 @@ function TreeProblem() {
     </section>
   );
 }
+
+const lessonTitle = "Подібність прямокутних трикутників";
+const lessonId = "right-triangle-similarity";
+
 export default function App() {
+  const lesson = new URLSearchParams(window.location.search).get("lesson");
+  if (lesson === lessonId) return <Lesson />;
+  return (
+    <main className="min-h-screen bg-gray-100 px-4 pt-[13vh] pb-12">
+      <title>Тема</title>
+      <h1 className="mb-8 text-center text-4xl font-bold text-black sm:mb-12 sm:text-5xl">
+        Тема
+      </h1>
+      <nav
+        aria-label="Тема"
+        className="mx-auto max-w-2xl rounded-xl bg-white p-4 shadow-lg sm:p-9"
+      >
+        <a
+          href={`?lesson=${lessonId}`}
+          className="block rounded-xl bg-[#2f7eff] p-5 text-lg font-medium text-white transition-colors hover:bg-blue-600 focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-blue-700 sm:p-6 sm:text-2xl"
+        >
+          {lessonTitle}
+        </a>
+      </nav>
+    </main>
+  );
+}
+
+function Lesson() {
   const [tab, setTab] = useState("theory");
   const [answers, setAnswers] = useState({});
   const score = quizData.filter(
@@ -1029,16 +1057,23 @@ export default function App() {
   ).length;
   return (
     <div className="min-h-screen flex flex-col">
+      <title>{lessonTitle}</title>
       <header className="bg-gradient-to-r from-blue-700 to-indigo-800 text-white py-6 px-4 shadow-md">
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
           <div>
+            <a
+              href="./"
+              className="inline-block mb-3 text-sm font-semibold hover:underline"
+            >
+              ← На головну
+            </a>
             <div className="flex items-center gap-2 text-blue-200 text-sm font-semibold uppercase tracking-wider mb-1">
               <span>Геометрія • 8 клас НУШ</span>
               <span>•</span>
               <span>За підручником О. Істера</span>
             </div>
             <h1 className="text-2xl md:text-3xl font-extrabold">
-              Подібність прямокутних трикутників
+              {lessonTitle}
             </h1>
             <p className="text-blue-100 text-sm md:text-base mt-1">
               Ознаки подібності та середні пропорційні відрізки (§§ 13–14)
